@@ -4,7 +4,7 @@ Version 1.0 — December 16, 2026
 
 ## 1. General provisions
 
-Developer: Diana Yulyevna Shashkina, Russian Federation. Contact: dunianderson7@gmail.com. These Terms govern use of the KEK: Escape mobile game for iOS and Android. The age rating is determined under the applicable app store rules and law. Where parental or guardian consent is legally required for use or purchases, it must be obtained. Registration is not required.
+Developer: Diana Yulyevna Shashkina, Russian Federation. Contact: dunianderson@yandex.ru. These Terms govern use of the KEK: Escape mobile game for iOS and Android. The age rating is determined under the applicable app store rules and law. Where parental or guardian consent is legally required for use or purchases, it must be obtained. Registration is not required.
 
 ## 2. License
 
@@ -34,4 +34,4 @@ Data processing is described in the separate Privacy Policy. Acceptance of these
 
 These Terms may be updated to reflect changes in functionality or law. The current version is available in the game. The laws of the Russian Federation apply without prejudice to mandatory consumer protections under applicable law in the user's country of residence.
 
-Contact: dunianderson7@gmail.com.
+Contact: dunianderson@yandex.ru.
