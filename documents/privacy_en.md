@@ -4,7 +4,7 @@ Version 1.0 — December 16, 2026
 
 ## 1. Developer
 
-Diana Yulyevna Shashkina, a self-employed individual applying the professional income tax regime, Russian Federation. Contact: dunianderson7@gmail.com. This policy applies to the iOS and Android versions.
+Diana Yulyevna Shashkina, a self-employed individual applying the professional income tax regime, Russian Federation. Contact: dunianderson@yandex.ru. This policy applies to the iOS and Android versions.
 
 ## 2. Game data
 
@@ -46,7 +46,7 @@ Local data remains until app data is cleared or the game is uninstalled, subject
 
 ## 9. Rights and controls
 
-Subject to applicable law, users may request information, access, correction, deletion, restriction and portability, object to processing, withdraw consent and complain to a competent supervisory authority. Contact: dunianderson7@gmail.com. Advertising consent choices can be changed in the game’s privacy settings. Advertising identifiers and tracking permissions can be managed through device settings. Refusing personalization does not guarantee that ads will stop. The Developer handles deletion requests within the scope of its authority; deleting local data does not delete information held by Yandex or app stores. Withdrawal does not affect the lawfulness of prior processing.
+Subject to applicable law, users may request information, access, correction, deletion, restriction and portability, object to processing, withdraw consent and complain to a competent supervisory authority. Contact: dunianderson@yandex.ru. Advertising consent choices can be changed in the game’s privacy settings. Advertising identifiers and tracking permissions can be managed through device settings. Refusing personalization does not guarantee that ads will stop. The Developer handles deletion requests within the scope of its authority; deleting local data does not delete information held by Yandex or app stores. Withdrawal does not affect the lawfulness of prior processing.
 
 ## 10. Security and changes
 
